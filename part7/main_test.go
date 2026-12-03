@@ -29,8 +29,8 @@ func TestPerimeter(t *testing.T) {
 		sh Shape
 		want float64
 	}{
-		{Rectangle{12, 6}, 36.0},
-		{Circle{10}, 62.83},
+		{sh: Rectangle{height: 12, width: 6},want:  36.0},
+		{sh:Circle{radius: 10}, want: 62.83},
 	}
 
 	for _,tt := range PeriTests {
@@ -51,8 +51,8 @@ func TestArea(t *testing.T){
 		sh Shape
 		want float64
 	}{
-		{Rectangle{12, 6}, 72.0},
-		{Circle{10}, 314.1592653589793},
+		{sh : Rectangle{height : 12, width: 6}, want : 72.0},
+		{sh : Circle{radius: 10}, want: 314.1592653589793},
 	}
 	for _,tt := range AreaTests{
 		checkArea(t, tt.sh, tt.want)
